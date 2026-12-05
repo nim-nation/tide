@@ -6,4 +6,4 @@ description   = "Result composition helpers for Nimony"
 license       = "MIT"
 srcDir        = "src"
 
-requires "nim >= 0.6.4"
+requires "nim >= 0.6.5"
