@@ -1,7 +1,7 @@
 # Package: tide
 # Composition helpers for std/result.
 version       = "0.1.0"
-author        = "tide"
+author        = "nim-nation"
 description   = "Result composition helpers for Nimony"
 license       = "MIT"
 srcDir        = "src"

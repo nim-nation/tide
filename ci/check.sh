@@ -9,4 +9,5 @@ if grep -R -E "import (vessel|stratus|siphon|breeze)" src >/dev/null 2>&1; then
   exit 1
 fi
 
-./run-tests.sh
+# Tests live in run-tests.sh, a separate CI job (test stage):
+#   ./ci/check.sh && ./run-tests.sh
