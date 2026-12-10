@@ -5,5 +5,9 @@ author        = "nim-nation"
 description   = "Result composition helpers for Nimony"
 license       = "MIT"
 srcDir        = "src"
+compiler      = "nimony"
 
 requires "nim >= 0.6.5"
+
+task check, "leaf invariants and static checks", "sh ci/check.sh"
+task test, "compile and run the test suite", "sh run-tests.sh"
